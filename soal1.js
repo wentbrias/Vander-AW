@@ -15,20 +15,6 @@ function mapScoreToGrade(score) {
     if (score < 50) return 'E';
 }
 
-function toLetterGrade(students) {
-
-
-
-    const filterPassedStudent = students.filter((student) => {
-        if (student.score >= 60) return student;
-    }); //put your code here
-
-    const calculateAverage = students.reduce((a, b) => a + b.score, 0) / students.length;
-
-    console.log(mappedStudentWithScore);
-    console.log(filterPassedStudent);
-    console.log(calculateAverage);
-}
 
 function studentWithGrade(students) {
     const mappedStudentWithScore = students.map((student) => {
